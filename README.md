@@ -113,11 +113,11 @@ Status: COMPLETED
 
 [CLICK HERE TO VIEW DETAILS](https://euniceannechia.github.io/nali.html)
 
-<!-- <p>
+<!--<p>
 <a href="[PROJECT_1_GITHUB_URL]">
 <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-9D4EDD?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-</p> -->
+</p>-->
 
 ◈ PROJECT_002 — PC Assemble
 
@@ -129,24 +129,24 @@ Guided by the facilitators, this hands-on PC assembly workshop gave us the oppor
 Status: COMPLETED 
 
 [CLICK HERE TO VIEW DETAILS](https://euniceannechia.github.io/pc-assemble.html)
+
 <!-- <p>
 <a href="[PROJECT_2_GITHUB_URL]">
 <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-9D4EDD?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-</p>
+</p>-->
 
-◈ PROJECT_003 — [PROJECT NAME]
+◈ PROJECT_003 — TIS Webinar-Industry Talk
 
-[PROJECT CATEGORY / TYPE]
+Assignment 2 | Date: 26 October 2026
 
-[Write a short description of your third project.]
+Conducted via Cisco Webex by UTM lecturer Dr. Hafis, this industry talk on "How a Developer can become CEO" gave us valuable insights into bridging technical development with business strategy. Through this webinar and our collaborative poster design, we gained a deeper understanding of system architecture, market launch strategies, and effective teamwork.
 
-Tech Stack: [TECHNOLOGIES]
-Role: [YOUR ROLE]
-Highlights: [KEY FEATURES]
-Status: [COMPLETED / IN PROGRESS]
+Status: COMPLETED
 
-<p>
+[CLICK HERE TO VIEW DETAILS](https://euniceannechia.github.io/industry-talk.html)
+
+<!--<p>
 <a href="[PROJECT_3_GITHUB_URL]">
 <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-9D4EDD?style=for-the-badge&logo=github&logoColor=white" />
 </a>
