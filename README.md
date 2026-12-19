@@ -109,7 +109,9 @@ Assignment 1 | Date: 28 October 2026
 
 NALI also known as New Academia Learning Innovative, throughout the event at Dewan Sri Iskandar on 28Oct2026, it provided the benefit far beyond the traditional classroom environment.
 
-Status: IN PROGRESS
+Status: COMPLETED
+
+[CLICK HERE TO VIEW DETAILS](https://euniceannechia.github.io/nali.html)
 
 <!-- <p>
 <a href="[PROJECT_1_GITHUB_URL]">
@@ -126,6 +128,7 @@ Guided by the facilitators, this hands-on PC assembly workshop gave us the oppor
 
 Status: COMPLETED 
 
+[CLICK HERE TO VIEW DETAILS](https://euniceannechia.github.io/pc-assemble.html)
 <!-- <p>
 <a href="[PROJECT_2_GITHUB_URL]">
 <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-9D4EDD?style=for-the-badge&logo=github&logoColor=white" />
