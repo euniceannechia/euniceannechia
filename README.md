@@ -111,6 +111,8 @@ NALI also known as New Academia Learning Innovative, throughout the event at Dew
 
 Status: COMPLETED
 
+[WATCH THE VIDEO HERE!](https://drive.google.com/file/d/1WJae32c1ZDkyOyHmYbj_7ePiiwVpaAUz/view?usp=drive_link)
+
 [CLICK HERE TO VIEW DETAILS](https://euniceannechia.github.io/nali.html)
 
 <!--<p>
@@ -136,21 +138,31 @@ Status: COMPLETED
 </a>
 </p>-->
 
-◈ PROJECT_003 — TIS Webinar-Industry Talk
+◈ PROJECT_003 — TIS Webinar-Industry Talk 1.0
 
 Assignment 2 | Date: 26 October 2026
 
-Conducted via Cisco Webex by UTM lecturer Dr. Hafis, this industry talk on "How a Developer can become CEO" gave us valuable insights into bridging technical development with business strategy. Through this webinar and our collaborative poster design, we gained a deeper understanding of system architecture, market launch strategies, and effective teamwork.
+Conducted via Cisco Webex by UTM lecturer Dr. Hafis, this industry talk on "How a Developer can become CEO" gave us valuable insights into bridging technical development with business strategy. Through this webinar and our collaborative poster design, we gained a deeper understanding of system architecture, market launch strategies and effective teamwork.
 
 Status: COMPLETED
 
-[CLICK HERE TO VIEW DETAILS](https://euniceannechia.github.io/industry-talk.html)
+[CLICK HERE TO VIEW DETAILS](https://euniceannechia.github.io/industry-talk-1.0.html)
 
 <!--<p>
 <a href="[PROJECT_3_GITHUB_URL]">
 <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-9D4EDD?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 </p> -->
+
+◈ PROJECT_004 — TIS Webinar-Industry Talk 4.0
+
+Assignment 4 | Date: 09 December 2026
+
+Hosted via Cisco Webex, this industry talk by UTM alumnus Ts. Nor Faiz (Managing Director of Bintara Solutions and former Microsoft and Hitachi specialist) explored future career pathways for CS and IT graduates. Following the session, our five-member team collaborated to produce a newsletter summarizing key takeaways on building standout e-portfolios, gaining early workplace experience and strengthening teamwork.
+
+Status: COMPLETED
+
+[CLICK HERE TO VIEW DETAILS](https://euniceannechia.github.io/industry-talk-4.0.html)
 
 <!-- ===== ACHIEVEMENTS ===== -->
 
